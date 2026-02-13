@@ -1,5 +1,12 @@
 .env
+__pycache__/
+*.pyc
+images/
+*.mp4
+*.mp3
+*.wav
+*.pt
+*.bin
 client_secret.json
-_pycache/
-.venv/
 token.pickle
+*.log
